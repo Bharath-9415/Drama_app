@@ -67,7 +67,7 @@ export function proxy(request: NextRequest) {
   if (!pathname.startsWith("/api")) {
     return NextResponse.next();
   }
-  if (pathname.startsWith("/api/slycut")) || pathname.startsWith("/api/b2")){
+  if (pathname.startsWith("/api/slycut") || pathname.startsWith("/api/b2")){
     return NextResponse.next();
   }
   // Block known automated scraper User-Agents and empty UAs
